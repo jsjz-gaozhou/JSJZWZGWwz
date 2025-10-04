@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高州京尚建筑工程有限公司 - 粤西农村自建房专家</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- 引入官方字体 -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* 自定义样式 */
+        .bg-primary {
+            background-color: #1a365d;
+        }
+        .text-primary {
+            color: #1a365d;
+        }
+        .bg-secondary {
+            background-color: #2b6cb0;
+        }
+        .text-secondary {
+            color: #2b6cb0;
+        }
+        .hover-lift {
+            transition: transform 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-5px);
+        }
+        .section-padding {
+            padding: 80px 0;
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: #ffffff;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        /* 官方严肃字体样式 */
+        .official-font {
+            font-family: 'Noto Serif SC', 'SimSun', serif;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Noto Serif SC', 'SimSun', serif;
+            font-weight: 600;
+        }
+        
+        .nav-link {
+            font-family: 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+            font-weight: 400;
+        }
+        
+        .hero-title {
+            font-family: 'Noto Serif SC', 'SimSun', serif;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        
+        body {
+            font-family: 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+            font-weight: 400;
+        }
+        
+        /* 金色渐变文字效果 */
+        .gold-gradient {
+            background: linear-gradient(135deg, #f5c642 0%, #f9e39a 50%, #ffffff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-fill-color: transparent;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 overflow-x-hidden">
+    <!-- 导航栏 -->
+    <header class="bg-primary text-white fixed w-full top-0 z-50 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <img src="img/logo1.jpg" alt="京尚建筑logo" class="h-28 w-auto mr-3 rounded">
+                    <span class="text-4xl official-font gold-gradient">高州京尚建筑工程有限公司</span>
+                </div>
+                <!-- 桌面导航 -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link hover:text-gray-300">首页</a>
+                    <a href="#cases" class="nav-link hover:text-gray-300">案例展示</a>
+                    <a href="#about" class="nav-link hover:text-gray-300">关于我们</a>
+                    <a href="#services" class="nav-link hover:text-gray-300">服务项目</a>
+                    <a href="#contact" class="nav-link hover:text-gray-300">联系我们</a>
+                </nav>
+                <!-- 移动端菜单按钮 -->
+                <button class="md:hidden text-white focus:outline-none" id="menu-toggle">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- 移动端导航菜单 -->
+                <div class="md:hidden hidden bg-secondary" id="mobile-menu">
+                    <div class="container mx-auto px-4 py-4 flex flex-col space-y-4">
+                        <a href="#home" class="hover:text-gray-300">首页</a>
+                        <a href="#cases" class="hover:text-gray-300">案例展示</a>
+                        <a href="#about" class="hover:text-gray-300">关于我们</a>
+                        <a href="#services" class="hover:text-gray-300">服务项目</a>
+                        <a href="#contact" class="hover:text-gray-300">联系我们</a>
+                    </div>
+                </div>
+    </header>
+
+    <!-- 首页横幅 -->
+    <section id="home" class="h-screen flex items-center justify-center bg-white" style="margin-top: -64px; padding-top: 64px;">
+        <div class="w-full h-full px-8 md:px-16 lg:px-24">
+            <div class="relative w-full h-full">
+                <div class="bg-cover bg-center h-full w-full" style="background-image: url('img/4bfd31879a4efcce3809da850f782923.jpg');">
+                    <div class="bg-black bg-opacity-50 w-full h-full flex items-center justify-center">
+                        <div class="text-center text-white px-4">
+                            <h1 class="text-4xl md:text-6xl mb-4 animate-fadeIn hero-title">高州京尚建筑工程有限公司</h1>
+                            <p class="text-xl md:text-2xl mb-8 official-font">粤西农村自建房专家 · 打造您的理想家园</p>
+                            <a href="#contact" class="bg-secondary hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-full transition-all duration-300 hover-lift inline-block">
+                                立即咨询 <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 案例展示 -->
+    <section id="cases" class="section-padding bg-gray-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl text-primary mb-4 official-font">案例展示</h2>
+                <div class="w-24 h-1 bg-secondary mx-auto mb-6"></div>
+                <p class="text-gray-600 w-full">我们已成功完成数百个农村自建房项目，以下是部分精选案例，展示我们的专业水平和施工质量。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 案例 1：中式风格 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover-lift">
+                    <div class="relative overflow-hidden">
+                        <img src="img/Enscape_2025-05-20-11-36-42.jpg" alt="中式风格别墅" class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110">
+                        <div class="absolute bottom-0 left-0 w-full bg-primary bg-opacity-70 text-white p-4">
+                            <h3 class="text-xl official-font">中式风格别墅</h3>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">融合传统中式元素与现代设计理念，展现东方美学与文化底蕴。</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-secondary font-bold">2020年完成</span>
+                            <a href="chinese-style-details2.html" class="text-primary hover:text-secondary font-bold flex items-center">
+                                查看详情 <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 案例 2：欧式风格 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover-lift">
+                    <div class="relative overflow-hidden">
+                        <img src="img/b0322cb42fdac6ea83601ae8c9f6d12c.jpg" alt="欧式风格别墅" class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110">
+                        <div class="absolute bottom-0 left-0 w-full bg-primary bg-opacity-70 text-white p-4">
+                            <h3 class="text-xl official-font">欧式风格别墅</h3>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">经典欧式建筑风格，以优雅的线条、精致的装饰和宽敞的空间著称。</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-secondary font-bold">2022年完成</span>
+                            <a href="european-style-details2.html" class="text-primary hover:text-secondary font-bold flex items-center">
+                                查看详情 <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 案例 3：现代风格 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover-lift">
+                    <div class="relative overflow-hidden">
+                        <img src="img/现3.jpg" alt="现代风格住宅" class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110">
+                        <div class="absolute bottom-0 left-0 w-full bg-primary bg-opacity-70 text-white p-4">
+                            <h3 class="text-xl official-font">现代风格住宅</h3>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">简约时尚的现代设计风格，注重功能性和空间利用，体现当代生活方式。</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-secondary font-bold">2025年完成</span>
+                            <a href="modern-style-details2.html" class="text-primary hover:text-secondary font-bold flex items-center">
+                                查看详情 <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#" class="inline-block border-2 border-primary text-primary hover:bg-primary hover:text-white font-bold py-3 px-6 rounded-full transition-all duration-300">
+                    查看更多案例 <i class="fas fa-chevron-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="section-padding bg-gray-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl text-primary mb-4 official-font">关于我们</h2>
+                <div class="w-24 h-1 bg-secondary mx-auto mb-6"></div>
+                <p class="text-gray-600 mx-auto">高州京尚建筑工程有限公司专注于粤西地区农村自建房别墅设计与施工，致力于为振兴乡村提供高品质的建筑服务。</p>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <img src="img/3ea3a87e5100a216f8e691633fba1e1e.png" alt="公司团队" class="rounded-lg shadow-lg hover-lift w-full">
+                </div>
+                <div class="md:w-1/2">
+                    <h3 class="text-3xl text-primary mb-2 official-font text-center">公司简介</h3>
+                    <div class="w-24 h-1 bg-secondary mx-auto mb-6"></div>
+                    <div class="text-center">
+                    <p class="text-gray-600 mb-6 text-lg">高州京尚建筑工程有限公司，是一家专业从事农村自建房别墅设计、施工、装修一体化服务的企业。公司拥有一支经验丰富、技术精湛的专业团队，多年以来专注于粤西地区农村住宅建设，深刻理解当地的建筑风格、文化特色和居民需求。我们坚持"质量第一、客户至上"的原则，以"打造高品质农村住宅，助力振兴乡村"为使命，致力于为广大农村居民提供安全、舒适、美观、经济的住宅解决方案。</p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>专业资质认证</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>三十年施工经验</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>全程质量管控</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>完善售后保障</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服务项目 -->
+    <section id="services" class="section-padding bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl text-primary mb-4 official-font">服务项目</h2>
+                <div class="w-24 h-1 bg-secondary mx-auto mb-6"></div>
+                <p class="text-gray-600 mx-auto">我们提供全方位的农村自建房服务，从设计到施工，从装修到售后，为您打造一站式的建房体验。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 服务项 1 -->
+                <div class="bg-gray-50 rounded-lg shadow-lg p-6 hover-lift">
+                    <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-pencil-ruler text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl text-primary mb-3 official-font">住宅设计</h3>
+                    <p class="text-gray-600 mb-4">根据您的需求和地块条件，提供个性化的住宅设计方案，包括平面图、效果图、结构图等，确保房屋美观、实用、安全。</p>
+                    <ul class="text-gray-600 space-y-2 mb-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>单层/多层住宅设计</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>中式/欧式/现代风格</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>节能/环保设计</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 服务项 2 -->
+                <div class="bg-gray-50 rounded-lg shadow-lg p-6 hover-lift">
+                    <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-hammer text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl text-primary mb-3 official-font">建筑施工</h3>
+                    <p class="text-gray-600 mb-4">专业的施工团队，严格的质量管控，确保房屋建造过程安全、高效、优质，让您省心、放心。</p>
+                    <ul class="text-gray-600 space-y-2 mb-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>地基与基础工程</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>主体结构施工</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>水电安装工程</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 服务项 3 -->
+                <div class="bg-gray-50 rounded-lg shadow-lg p-6 hover-lift">
+                    <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-paint-brush text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl text-primary mb-3 official-font">室内装修</h3>
+                    <p class="text-gray-600 mb-4">提供一站式的室内装修服务，从设计到施工，为您打造舒适、美观、个性化的居住空间。</p>
+                    <ul class="text-gray-600 space-y-2 mb-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>全屋装修设计</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>墙面/地面/天花板装修</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>家具/家电配置</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 服务项 4 -->
+                <div class="bg-gray-50 rounded-lg shadow-lg p-6 hover-lift">
+                    <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-tree text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl text-primary mb-3 official-font">庭院设计</h3>
+                    <p class="text-gray-600 mb-4">为您的住宅打造美丽、实用的庭院空间，包括绿化、景观、休闲区域等，提升住宅的整体品质。</p>
+                    <ul class="text-gray-600 space-y-2 mb-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>庭院景观设计</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>绿化植物配置</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>休闲区域打造</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 服务项 5 -->
+                <div class="bg-gray-50 rounded-lg shadow-lg p-6 hover-lift">
+                    <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-file-contract text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl text-primary mb-3 official-font">工程预算</h3>
+                    <p class="text-gray-600 mb-4">提供详细的工程预算方案，透明报价，避免 hidden costs，让您清楚了解每一笔开支。</p>
+                    <ul class="text-gray-600 space-y-2 mb-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>精准工程量计算</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>材料价格明细</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>人工费与管理费</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 服务项 6 -->
+                <div class="bg-gray-50 rounded-lg shadow-lg p-6 hover-lift">
+                    <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-tools text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl text-primary mb-3 official-font">售后维护</h3>
+                    <p class="text-gray-600 mb-4">提供完善的售后维护服务，及时解决您在居住过程中遇到的问题，让您无后顾之忧。</p>
+                    <ul class="text-gray-600 space-y-2 mb-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>定期回访与检查</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>维修与更换服务</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-angle-right text-secondary mt-1 mr-2"></i>
+                            <span>终身技术支持</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客户评价 -->
+    <section class="section-padding bg-primary text-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl mb-4 official-font">客户评价</h2>
+                <div class="w-24 h-1 bg-white mx-auto mb-6"></div>
+                <p class="max-w-2xl mx-auto">听听我们的客户怎么说，他们的满意是我们最大的动力。</p>
+            </div>
+
+            <div class="testimonial-slider relative">
+                <div class="overflow-hidden">
+                    <div class="testimonial-track flex transition-transform duration-500 ease-in-out" id="testimonialTrack">
+                        <!-- 评价 1 -->
+                        <div class="testimonial-slide min-w-full md:min-w-[50%] lg:min-w-[33.333%] px-4">
+                            <div class="bg-white bg-opacity-10 rounded-lg p-6 hover-lift h-full">
+                                <div class="text-center mb-4">
+                                    <h4 class="official-font text-xl">李先生</h4>
+                                </div>
+                                <div class="mb-4 text-yellow-400 flex justify-center">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="text-gray-300">"京尚建筑的团队非常专业，从设计到施工都很用心，建造的房子质量很好，外观也很漂亮，我们全家都很满意。"</p>
+                            </div>
+                        </div>
+
+                        <!-- 评价 2 -->
+                        <div class="testimonial-slide min-w-full md:min-w-[50%] lg:min-w-[33.333%] px-4">
+                            <div class="bg-white bg-opacity-10 rounded-lg p-6 hover-lift h-full">
+                                <div class="text-center mb-4">
+                                    <h4 class="official-font text-xl">张女士</h4>
+                                </div>
+                                <div class="mb-4 text-yellow-400 flex justify-center">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="text-gray-300">"选择京尚建筑是我做的最正确的决定之一，他们不仅建造了漂亮的房子，还提供了很多实用的建议，服务非常周到。"</p>
+                            </div>
+                        </div>
+
+                        <!-- 评价 3 -->
+                        <div class="testimonial-slide min-w-full md:min-w-[50%] lg:min-w-[33.333%] px-4">
+                            <div class="bg-white bg-opacity-10 rounded-lg p-6 hover-lift h-full">
+                                <div class="text-center mb-4">
+                                    <h4 class="official-font text-xl">王先生</h4>
+                                </div>
+                                <div class="mb-4 text-yellow-400 flex justify-center">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <p class="text-gray-300">"京尚建筑的施工团队很专业，工作效率高，质量也有保障，价格合理，没有隐形消费，值得推荐给大家。"</p>
+                            </div>
+                        </div>
+
+                        <!-- 评价 4 -->
+                        <div class="testimonial-slide min-w-full md:min-w-[50%] lg:min-w-[33.333%] px-4">
+                            <div class="bg-white bg-opacity-10 rounded-lg p-6 hover-lift h-full">
+                                <div class="text-center mb-4">
+                                    <h4 class="official-font text-xl">陈女士</h4>
+                                </div>
+                                <div class="mb-4 text-yellow-400 flex justify-center">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="text-gray-300">"京尚建筑帮我们家建造的新房超出了我们的期望，设计合理，施工精细，尤其是庭院设计非常漂亮，亲戚朋友都赞不绝口。"</p>
+                            </div>
+                        </div>
+
+                        <!-- 评价 5 -->
+                        <div class="testimonial-slide min-w-full md:min-w-[50%] lg:min-w-[33.333%] px-4">
+                            <div class="bg-white bg-opacity-10 rounded-lg p-6 hover-lift h-full">
+                                <div class="text-center mb-4">
+                                    <h4 class="official-font text-xl">刘先生</h4>
+                                </div>
+                                <div class="mb-4 text-yellow-400 flex justify-center">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="text-gray-300">"作为在外工作的游子，我通过电话和微信就完成了房屋的设计和施工沟通，京尚建筑的团队非常专业和负责，让我非常省心。"</p>
+                            </div>
+                        </div>
+
+                        <!-- 评价 6 -->
+                        <div class="testimonial-slide min-w-full md:min-w-[50%] lg:min-w-[33.333%] px-4">
+                            <div class="bg-white bg-opacity-10 rounded-lg p-6 hover-lift h-full">
+                                <div class="text-center mb-4">
+                                    <h4 class="official-font text-xl">黄女士</h4>
+                                </div>
+                                <div class="mb-4 text-yellow-400 flex justify-center">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="text-gray-300">"京尚建筑的价格非常透明，施工过程中没有任何额外收费，而且他们的工人很专业，施工速度也很快，不到半年我们就住进了新房。"</p>
+                            </div>
+                        </div>
+
+                        <!-- 评价 7 -->
+                        <div class="testimonial-slide min-w-full md:min-w-[50%] lg:min-w-[33.333%] px-4">
+                            <div class="bg-white bg-opacity-10 rounded-lg p-6 hover-lift h-full">
+                                <div class="text-center mb-4">
+                                    <h4 class="official-font text-xl">赵先生</h4>
+                                </div>
+                                <div class="mb-4 text-yellow-400 flex justify-center">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="text-gray-300">"京尚建筑的设计师非常有耐心，根据我们的需求多次调整设计方案，最终呈现的效果比我们预期的还要好，非常感谢他们的专业服务！"</p>
+                            </div>
+                        </div>
+
+                        <!-- 评价 8 -->
+                        <div class="testimonial-slide min-w-full md:min-w-[50%] lg:min-w-[33.333%] px-4">
+                            <div class="bg-white bg-opacity-10 rounded-lg p-6 hover-lift h-full">
+                                <div class="text-center mb-4">
+                                    <h4 class="official-font text-xl">孙女士</h4>
+                                </div>
+                                <div class="mb-4 text-yellow-400 flex justify-center">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="text-gray-300">"我们家的老房子翻新交给了京尚建筑，他们不仅保留了原有的特色，还加入了现代元素，整个过程非常顺利，现在房子既美观又实用。"</p>
+                            </div>
+                        </div>
+
+                        <!-- 评价 9 -->
+                        <div class="testimonial-slide min-w-full md:min-w-[50%] lg:min-w-[33.333%] px-4">
+                            <div class="bg-white bg-opacity-10 rounded-lg p-6 hover-lift h-full">
+                                <div class="text-center mb-4">
+                                    <h4 class="official-font text-xl">周先生</h4>
+                                </div>
+                                <div class="mb-4 text-yellow-400 flex justify-center">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <p class="text-gray-300">"京尚建筑在施工过程中非常注重细节，每一道工序都严格把关，使用的材料也都是优质的，建成后的房子让我们非常满意，物超所值！"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 控制按钮 -->
+                <button class="absolute top-1/2 left-2 -translate-y-1/2 w-10 h-10 bg-primary bg-opacity-80 text-white rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all duration-300 z-10" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="absolute top-1/2 right-2 -translate-y-1/2 w-10 h-10 bg-primary bg-opacity-80 text-white rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all duration-300 z-10" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+
+                <!-- 指示器 -->
+                <div class="flex justify-center mt-8 space-x-2" id="testimonialIndicators">
+                    <button class="w-3 h-3 rounded-full bg-white opacity-100 transition-opacity duration-300"></button>
+                    <button class="w-3 h-3 rounded-full bg-white opacity-50 transition-opacity duration-300"></button>
+                    <button class="w-3 h-3 rounded-full bg-white opacity-50 transition-opacity duration-300"></button>
+                    <button class="w-3 h-3 rounded-full bg-white opacity-50 transition-opacity duration-300"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // 客户评价轮播功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const track = document.getElementById('testimonialTrack');
+            const slides = document.querySelectorAll('.testimonial-slide');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            const indicators = document.getElementById('testimonialIndicators').children;
+            let currentIndex = 0;
+            let slideWidth = 100;
+            let slidesPerView = 1;
+            let interval;
+
+            // 设置视口宽度对应的显示数量
+            function updateSlidesPerView() {
+                if (window.innerWidth >= 1024) {
+                    slidesPerView = 3;
+                } else if (window.innerWidth >= 768) {
+                    slidesPerView = 2;
+                } else {
+                    slidesPerView = 1;
+                }
+                slideWidth = 100 / slidesPerView;
+                slides.forEach(slide => {
+                    slide.style.minWidth = `${slideWidth}%`;
+                });
+                updateSlidePosition();
+            }
+
+            // 更新轮播位置
+            function updateSlidePosition() {
+                track.style.transform = `translateX(-${currentIndex * slideWidth}%)`;
+                // 更新指示器
+                for (let i = 0; i < indicators.length; i++) {
+                    if (i === Math.floor(currentIndex / slidesPerView)) {
+                        indicators[i].classList.remove('opacity-50');
+                        indicators[i].classList.add('opacity-100');
+                    } else {
+                        indicators[i].classList.remove('opacity-100');
+                        indicators[i].classList.add('opacity-50');
+                    }
+                }
+            }
+
+            // 下一张
+            function nextSlide() {
+                const maxIndex = slides.length - slidesPerView;
+                if (currentIndex >= maxIndex) {
+                    currentIndex = 0;
+                } else {
+                    currentIndex++;
+                }
+                updateSlidePosition();
+            }
+
+            // 上一张
+            function prevSlide() {
+                const maxIndex = slides.length - slidesPerView;
+                if (currentIndex <= 0) {
+                    currentIndex = maxIndex;
+                } else {
+                    currentIndex--;
+                }
+                updateSlidePosition();
+            }
+
+            // 启动自动轮播
+            function startAutoSlide() {
+                interval = setInterval(nextSlide, 5000); // 5秒切换一次
+            }
+
+            // 停止自动轮播
+            function stopAutoSlide() {
+                clearInterval(interval);
+            }
+
+            // 初始化
+            updateSlidesPerView();
+            startAutoSlide();
+
+            // 事件监听
+            prevBtn.addEventListener('click', () => {
+                stopAutoSlide();
+                prevSlide();
+                startAutoSlide();
+            });
+
+            nextBtn.addEventListener('click', () => {
+                stopAutoSlide();
+                nextSlide();
+                startAutoSlide();
+            });
+
+            // 窗口大小变化时更新
+            window.addEventListener('resize', updateSlidesPerView);
+
+            // 指示器点击事件
+            for (let i = 0; i < indicators.length; i++) {
+                indicators[i].addEventListener('click', () => {
+                    stopAutoSlide();
+                    currentIndex = i * slidesPerView;
+                    updateSlidePosition();
+                    startAutoSlide();
+                });
+            }
+
+            // 鼠标悬停时停止自动轮播
+            const slider = document.querySelector('.testimonial-slider');
+            slider.addEventListener('mouseenter', stopAutoSlide);
+            slider.addEventListener('mouseleave', startAutoSlide);
+        });
+    </script>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="section-padding bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl text-primary mb-4 official-font">联系我们</h2>
+                <div class="w-24 h-1 bg-secondary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">如果您有任何疑问或需求，欢迎随时联系我们，我们将竭诚为您服务。</p>
+            </div>
+
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <div class="bg-gray-50 rounded-lg shadow-lg p-6 h-full">
+                        <h3 class="text-2xl text-primary mb-6 official-font">联系方式</h3>
+                        <div class="space-y-2">
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-primary official-font">联系电话</h4>
+                                    <p class="text-gray-600">13828643853</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-primary official-font">公司地址</h4>
+                                    <p class="text-gray-600">广东高州市商汇大厦507</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-primary official-font">微信号</h4>
+                                    <p class="text-gray-600">微信号：13828643853</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-primary official-font">营业时间</h4>
+                                    <p class="text-gray-600">周一至周日 9:00-18:00</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8">
+                            <h4 class="text-primary mb-4 official-font">关注我们</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center hover:bg-secondary transition-colors duration-300">
+                                    <i class="fab fa-weixin"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center hover:bg-secondary transition-colors duration-300">
+                                    <i class="fab fa-weibo"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center hover:bg-secondary transition-colors duration-300">
+                                    <i class="fab fa-qq"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:w-1/2">
+                    <div class="bg-gray-50 rounded-lg shadow-lg p-6">
+                        <h3 class="text-2xl text-primary mb-6 official-font">在线咨询</h3>
+                        <form id="contact-form">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                                <div>
+                                    <label for="name" class="block text-gray-700 font-bold mb-2">姓名</label>
+                                    <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="请输入您的姓名">
+                                </div>
+                                <div>
+                                    <label for="phone" class="block text-gray-700 font-bold mb-2">电话</label>
+                                    <input type="tel" id="phone" name="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="请输入您的电话">
+                                </div>
+                            </div>
+                            <div class="mb-6">
+                                <label for="email" class="block text-gray-700 font-bold mb-2">微信号</label>
+                                <input type="text" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="请输入您的微信号">
+                            </div>
+                            <div class="mb-6">
+                                <label for="subject" class="block text-gray-700 font-bold mb-2">咨询主题</label>
+                                <select id="subject" name="subject" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                                    <option value="">请选择咨询主题</option>
+                                    <option value="design">住宅设计</option>
+                                    <option value="construction">建筑施工</option>
+                                    <option value="renovation">室内装修</option>
+                                    <option value="budget">工程预算</option>
+                                    <option value="other">其他问题</option>
+                                </select>
+                            </div>
+                            <div class="mb-6">
+                                <label for="message" class="block text-gray-700 font-bold mb-2">留言内容</label>
+                                <textarea id="message" name="message" rows="5" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="请输入您的留言内容"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-primary hover:bg-secondary text-white font-bold py-3 px-6 rounded-lg transition-all duration-300 hover-lift">
+                                提交留言 <i class="fas fa-paper-plane ml-2"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 地图 -->
+    <section class="h-96 bg-gray-200">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3161.5572197115616!2d110.91482231528336!3d21.939518885520323!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3145875f4a252353%3A0x4f66f0a6b8d0f539!2z5b6u5Z-O5bCP5Lqs5Lmf5Lq65Y6f5YmN55Sf5rOV57uc56eR5oqA5pyv5Lyg55Sf!5e0!3m2!1szh-CN!2sus!4v1622743358761!5m2!1szh-CN!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-primary text-white pt-12 pb-6">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl mb-4 official-font">关于京尚</h3>
+                    <p class="text-gray-300 mb-4">高州京尚建筑工程有限公司专注于粤西地区农村自建房设计与施工，致力于为振兴乡村提供高品质的建筑服务。</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">
+                            <i class="fab fa-weixin"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">
+                            <i class="fab fa-weibo"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">
+                            <i class="fab fa-qq"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl mb-4 official-font">服务项目</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">住宅设计</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">建筑施工</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">室内装修</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">庭院设计</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">工程预算</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">售后维护</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl mb-4 official-font">快速链接</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-300 hover:text-white transition-colors duration-300">首页</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-white transition-colors duration-300">关于我们</a></li>
+                        <li><a href="#services" class="text-gray-300 hover:text-white transition-colors duration-300">服务项目</a></li>
+                        <li><a href="#cases" class="text-gray-300 hover:text-white transition-colors duration-300">案例展示</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-white transition-colors duration-300">联系我们</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl mb-4 official-font">联系我们</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-phone-alt mr-2 mt-1"></i>
+                            <span class="text-gray-300">13828643853</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mr-2 mt-1"></i>
+                            <span class="text-gray-300">广东高州市商汇大厦507</span>
+                        </li>
+
+                        <li class="flex items-start">
+                            <i class="fas fa-clock mr-2 mt-1"></i>
+                            <span class="text-gray-300">周一至周日 8:00-18:00</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-6 mt-6 text-center text-gray-400">
+                <p>&copy; 2025 高州京尚建筑工程有限公司 版权所有 | 粤ICP备12345678号</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 导航栏滚动效果
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-primary/95', 'shadow-md');
+                navbar.classList.remove('bg-primary');
+            } else {
+                navbar.classList.remove('bg-primary/95', 'shadow-md');
+                navbar.classList.add('bg-primary');
+            }
+        });
+
+        // 移动端菜单切换
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', function() {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                // 关闭移动端菜单
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // 表单提交处理
+        const contactForm = document.getElementById('contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                // 这里可以添加表单验证和提交逻辑
+                alert('感谢您的留言，我们会尽快回复您！');
+                contactForm.reset();
+            });
+        }
+
+        // 页面加载动画
+        window.addEventListener('load', function() {
+            document.body.classList.add('loaded');
+        });
+    </script>
+</body>
+</html>

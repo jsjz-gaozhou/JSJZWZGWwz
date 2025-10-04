@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>欧式风格别墅 - 高州京尚建筑工程有限公司</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e40af',
+                        secondary: '#3b82f6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .hover-lift {
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+            .hover-lift:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            }
+            .official-font {
+                font-family: "SimHei", "Microsoft YaHei", sans-serif;
+                font-weight: bold;
+                letter-spacing: 0.05em;
+            }
+            .gold-gradient {
+                background: linear-gradient(135deg, #f5c642 0%, #f9e39a 50%, #ffffff 100%);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+                text-fill-color: transparent;
+                display: inline-block;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <img src="img/logo1.jpg" alt="京尚建筑logo" class="h-14 w-auto mr-3 rounded">
+                    <span class="text-2xl font-bold gold-gradient">高州京尚建筑工程有限公司</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-primary font-medium transition-colors">首页</a>
+                    <a href="index.html#services" class="text-gray-600 hover:text-primary font-medium transition-colors">服务项目</a>
+                    <a href="index.html#cases" class="text-primary font-medium">案例展示</a>
+                    <a href="index.html#testimonials" class="text-gray-600 hover:text-primary font-medium transition-colors">客户评价</a>
+                    <a href="index.html#contact" class="text-gray-600 hover:text-primary font-medium transition-colors">联系我们</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-gray-600 hover:text-primary focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- 移动端菜单 -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg absolute w-full">
+            <div class="container mx-auto px-4 py-3 space-y-3">
+                <a href="index.html" class="block text-gray-600 hover:text-primary font-medium py-2 transition-colors">首页</a>
+                <a href="index.html#services" class="block text-gray-600 hover:text-primary font-medium py-2 transition-colors">服务项目</a>
+                <a href="index.html#cases" class="block text-primary font-medium py-2">案例展示</a>
+                <a href="index.html#testimonials" class="block text-gray-600 hover:text-primary font-medium py-2 transition-colors">客户评价</a>
+                <a href="index.html#contact" class="block text-gray-600 hover:text-primary font-medium py-2 transition-colors">联系我们</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 案例详情头部 -->
+    <header class="bg-primary text-white py-16">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-3xl md:text-4xl font-bold mb-2">欧式风格别墅</h1>
+                <p class="text-xl text-gray-300">2024年完成</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- 案例详情内容 -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+                <!-- 别墅图片 -->
+                <div class="space-y-4">
+                    <img src="img/b0322cb42fdac6ea83601ae8c9f6d12c.jpg" alt="欧式风格别墅外观" class="w-full h-auto rounded-lg shadow-lg object-cover">
+                </div>
+
+                <!-- 平面图 -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-lg">
+                    <h2 class="text-2xl font-bold text-primary mb-4 flex items-center">
+                        <i class="fas fa-blueprint mr-2"></i> 平面展示
+                    </h2>
+                    <div class="bg-white p-4 rounded-lg border border-gray-200 mb-4">
+                        <img src="img/7ad699b3c8fc163dd022fc437d9ebfc3.png" alt="欧式风格别墅平面图" class="w-full h-auto rounded-lg">
+                    </div>
+                    <div class="space-y-2 text-gray-600">
+                        <p><span class="font-semibold">占地面积:</span> 180平方米</p>
+
+                        <p><span class="font-semibold">层数:</span> 3.5层</p>
+                        <p><span class="font-semibold">结构形式:</span> 框架结构</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- 作品介绍 -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-lg">
+                    <h2 class="text-2xl font-bold text-primary mb-4 flex items-center">
+                        <i class="fas fa-info-circle mr-2"></i> 作品介绍
+                    </h2>
+                    <p class="text-gray-600 mb-4">
+                        本项目为欧式风格别墅，于2022年完成建设。建筑融合了欧洲古典建筑元素与现代设计理念，打造出豪华典雅的居住空间。
+                    </p>
+                    <p class="text-gray-600">
+                        别墅整体采用对称设计，外墙以米黄色为主色调，搭配深褐色屋顶，呈现出典型的欧式建筑风格。细节处理上运用了廊柱、浮雕、尖顶等欧式建筑元素，彰显高贵典雅的气质。
+                    </p>
+                </div>
+
+                <!-- 主要特点 -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-lg">
+                    <h2 class="text-2xl font-bold text-primary mb-4 flex items-center">
+                        <i class="fas fa-star mr-2"></i> 主要特点
+                    </h2>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-secondary mt-1 mr-2"></i>
+                            <span>欧式古典风格与现代功能的完美融合</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-secondary mt-1 mr-2"></i>
+                            <span>对称布局，彰显庄重与大气</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-secondary mt-1 mr-2"></i>
+                            <span>精致的浮雕和廊柱装饰</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-secondary mt-1 mr-2"></i>
+                            <span>独立车库和观景露台</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-secondary mt-1 mr-2"></i>
+                            <span>高挑空客厅，空间感强烈</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 材料与工艺 -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-lg">
+                    <h2 class="text-2xl font-bold text-primary mb-4 flex items-center">
+                        <i class="fas fa-hammer mr-2"></i> 材料与工艺
+                    </h2>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-start">
+                            <i class="fas fa-bricks text-secondary mt-1 mr-2"></i>
+                            <span>高级文化石外墙，质感细腻</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-tree text-secondary mt-1 mr-2"></i>
+                            <span>实木门窗，配双层中空玻璃</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-paint-brush text-secondary mt-1 mr-2"></i>
+                            <span>优质外墙真石漆</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-cogs text-secondary mt-1 mr-2"></i>
+                            <span>专业屋面防水系统</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-tint text-secondary mt-1 mr-2"></i>
+                            <span>品牌卫浴和厨具</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 返回案例列表 -->
+    <section class="py-8 bg-gray-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <a href="index.html#cases" class="inline-block bg-primary hover:bg-primary/90 text-white font-bold py-3 px-6 rounded-full transition-all duration-300 flex items-center justify-center mx-auto">
+                <i class="fas fa-arrow-left mr-2"></i> 返回案例列表
+            </a>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">京尚建筑</h3>
+                    <p class="text-gray-400 mb-4">专业的农村自建房设计、施工、装修一体化服务提供商，为您打造高品质的住宅空间。</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-weixin text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-weibo text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-qq text-xl"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-4">快速链接</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-white transition-colors">首页</a></li>
+                        <li><a href="index.html#services" class="hover:text-white transition-colors">服务项目</a></li>
+                        <li><a href="index.html#cases" class="hover:text-white transition-colors">案例展示</a></li>
+                        <li><a href="index.html#testimonials" class="hover:text-white transition-colors">客户评价</a></li>
+                        <li><a href="index.html#contact" class="hover:text-white transition-colors">联系我们</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-4">服务项目</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">建筑设计</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">施工建设</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">室内装修</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">景观设计</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">预算报价</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl mb-4 official-font">联系我们</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-phone-alt mr-2 mt-1"></i>
+                            <span class="text-gray-300">13828643853</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mr-2 mt-1"></i>
+                            <span class="text-gray-300">广东高州市商汇大厦507</span>
+                        </li>
+
+                        <li class="flex items-start">
+                            <i class="fas fa-clock mr-2 mt-1"></i>
+                            <span class="text-gray-300">周一至周日 8:00-18:00</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-6 mt-6 text-center text-gray-400">
+                <p>&copy; 2025 高州京尚建筑工程有限公司 版权所有 | 粤ICP备12345678号</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 移动端菜单切换
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
